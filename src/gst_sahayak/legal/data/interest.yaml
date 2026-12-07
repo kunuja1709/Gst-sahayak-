@@ -1,0 +1,30 @@
+# Interest rates under Section 50 CGST Act.  Versions of one series must not overlap.
+- id: INT_50_1_RATE
+  series: interest.delayed_payment
+  provision: "Section 50(1) CGST Act, 2017"
+  description: "Interest on tax not paid by the due date (applies to short-paid tax found in scrutiny)."
+  effective_from: 2022-04-01
+  rate_percent: 18
+  provenance:
+    citation: "Notification No. 13/2017-Central Tax dated 28.06.2017 (rate of interest under section 50(1))"
+    source_urls:
+      - "https://gstcouncil.gov.in/sites/default/files/2024-04/notfctn-13-central-tax-english.pdf"
+    verification: verified_primary
+    verified_on: 2026-10-24
+    notes: "Rate has been 18% p.a. since 01.07.2017. Legal Master coverage starts 01.04.2022 (FY 2022-23)."
+
+- id: INT_50_3_RATE
+  series: interest.itc_wrongly_availed_utilised
+  provision: "Section 50(3) CGST Act, 2017 (as substituted by Finance Act, 2022); Rule 88B(3)"
+  description: "Interest on input tax credit wrongly availed and utilised."
+  effective_from: 2022-04-01
+  rate_percent: 18
+  provenance:
+    citation: "Notification 13/2017-CT originally prescribed 24% for section 50(3); secondary sources report the rate was reduced to 18% retrospectively from 01.07.2017 through the Finance Act, 2022 / Sixth Schedule."
+    source_urls:
+      - "https://www.taxtmi.com/forum/issue?id=118761"
+      - "https://www.taxscan.in/?p=296542"
+      - "https://studycafe.in/cbic-notifies-levy-on-interest-on-undue-excess-claim-of-itc-with-retrospective-effect-142711.html"
+    verification: verified_secondary
+    verified_on: 2026-10-24
+    notes: "CONFIRM against the Finance Act 2022 Sixth Schedule text before relying on this rate in a demand."

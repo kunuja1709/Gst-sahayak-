@@ -1,0 +1,72 @@
+time_limits:
+  - id: ITC_16_4_FROM_OCT_2022
+    series: itc.availment_time_limit
+    provision: "Section 16(4) CGST Act (as amended by Finance Act, 2022, s.100)"
+    description: "No ITC on an invoice/debit note after 30 November following the end of the financial year to which it pertains, or the date of furnishing the relevant annual return, whichever is earlier."
+    effective_from: 2022-10-01
+    fixed_month: 11
+    fixed_day: 30
+    invoice_fy_from: "2022-23"
+    provenance:
+      citation: "Finance Act 2022 s.100(b); brought into force 01.10.2022 by Notification No. 18/2022-Central Tax dated 28.09.2022"
+      source_urls:
+        - "https://www.taxmann.com/post/blog/opinion-analysis-of-amendment-in-section-164-of-the-cgst-act-2017/"
+      verification: verified_secondary
+      verified_on: 2026-10-24
+      notes: "Replaced the earlier September-return due date (20 October). Encoded for invoices of FY 2022-23 onwards only; later amendments (sub-sections 16(5)/(6)) are not yet encoded."
+conditions:
+  - id: ITC_16_2_A
+    series: itc.condition.16_2_a
+    provision: "Section 16(2)(a)"
+    description: "Recipient holds a tax invoice or debit note (or other prescribed document)."
+    effective_from: 2022-04-01
+    clause: "16(2)(a)"
+    automatable: false
+    evidence: [tax_invoice]
+    provenance: &sec16_secondary
+      citation: "Section 16(2) CGST Act, 2017 - conditions for taking ITC"
+      source_urls: ["https://taxguru.in/goods-and-service-tax/restriction-avail-itc-section-16-2-aa-cgst-act.html"]
+      verification: verified_secondary
+      verified_on: 2026-10-24
+  - id: ITC_16_2_AA
+    series: itc.condition.16_2_aa
+    provision: "Section 16(2)(aa)"
+    description: "Supplier has furnished the invoice details in GSTR-1/IFF and they are communicated to the recipient (reflected in GSTR-2B)."
+    effective_from: 2022-04-01
+    clause: "16(2)(aa)"
+    automatable: true
+    evidence: [gstr2b, itc_register, gstr3b]
+    provenance:
+      citation: "Finance Act 2021 s.109; brought into force 01.01.2022 by Notification No. 39/2021-Central Tax dated 21.12.2021"
+      source_urls:
+        - "https://cbic-gst.gov.in/pdf/central-tax/notfctn-39-central-tax-english-2021.pdf"
+        - "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-197.pdf"
+      verification: verified_primary
+      verified_on: 2026-10-24
+  - id: ITC_16_2_B
+    series: itc.condition.16_2_b
+    provision: "Section 16(2)(b)"
+    description: "Goods or services have been received by the recipient."
+    effective_from: 2022-04-01
+    clause: "16(2)(b)"
+    automatable: false
+    evidence: [lorry_receipt, delivery_proof]
+    provenance: *sec16_secondary
+  - id: ITC_16_2_C
+    series: itc.condition.16_2_c
+    provision: "Section 16(2)(c)"
+    description: "Tax charged has actually been paid to the Government by the supplier (in cash or through ITC)."
+    effective_from: 2022-04-01
+    clause: "16(2)(c)"
+    automatable: false
+    evidence: [supplier_filing_status]
+    provenance: *sec16_secondary
+  - id: ITC_16_2_D
+    series: itc.condition.16_2_d
+    provision: "Section 16(2)(d)"
+    description: "Recipient has furnished the return under section 39 (GSTR-3B)."
+    effective_from: 2022-04-01
+    clause: "16(2)(d)"
+    automatable: true
+    evidence: [gstr3b]
+    provenance: *sec16_secondary

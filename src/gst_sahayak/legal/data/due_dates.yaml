@@ -1,0 +1,71 @@
+rules:
+  - id: DUE_3B_MONTHLY
+    series: due.gstr3b.monthly
+    provision: "Rule 61 CGST Rules, 2017 - monthly GSTR-3B (aggregate turnover above Rs 5 crore)"
+    description: "Due on the 20th of the month following the tax period."
+    effective_from: 2022-04-01
+    return_type: gstr3b
+    filer: monthly
+    day_of_month: 20
+    provenance:
+      citation: "Notification 05/2022-CT (17.05.2022) refers to 20th May 2022 as the original date for April 2022; staggered 20th/22nd/24th dates per Notifications 76/2020 and 82/2020-CT."
+      source_urls:
+        - "https://gstcouncil.gov.in/sites/default/files/2024-05/05_2022_ct_eng_2_1.pdf"
+        - "https://www.taxheal.com/?p=88055"
+      verification: verified_secondary
+      verified_on: 2026-10-24
+  - id: DUE_3B_QRMP_22
+    series: due.gstr3b.qrmp_22
+    provision: "QRMP scheme - quarterly GSTR-3B, 22nd-day state group"
+    description: "Due on the 22nd of the month following the quarter (listed states/UTs)."
+    effective_from: 2022-04-01
+    return_type: gstr3b
+    filer: qrmp_22
+    day_of_month: 22
+    state_codes: ["22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37"]
+    provenance:
+      citation: "GSTN advisory on staggered GSTR-3B dates (Chhattisgarh, MP, Gujarat, Maharashtra, Karnataka, Goa, Kerala, Tamil Nadu, Telangana, Andhra Pradesh, Daman & Diu, D&NH, Puducherry, A&N, Lakshadweep)."
+      source_urls: ["https://www.taxheal.com/?p=88055"]
+      verification: verified_secondary
+      verified_on: 2026-10-24
+      notes: "State list taken from the Oct 2020-Mar 2021 notification; confirm it still applies to the tax periods in question."
+  - id: DUE_3B_QRMP_24
+    series: due.gstr3b.qrmp_24
+    provision: "QRMP scheme - quarterly GSTR-3B, 24th-day state group"
+    description: "Due on the 24th of the month following the quarter (all other states/UTs)."
+    effective_from: 2022-04-01
+    return_type: gstr3b
+    filer: qrmp_24
+    day_of_month: 24
+    provenance:
+      citation: "GSTN advisory on staggered GSTR-3B dates."
+      source_urls: ["https://www.taxheal.com/?p=88055"]
+      verification: verified_secondary
+      verified_on: 2026-10-24
+  - id: DUE_1_MONTHLY
+    series: due.gstr1.monthly
+    provision: "Section 37 / Rule 59 - monthly GSTR-1"
+    description: "Due on the 11th of the month following the tax period."
+    effective_from: 2022-04-01
+    return_type: gstr1
+    filer: monthly
+    day_of_month: 11
+    provenance:
+      citation: "Secondary summary of GST return due dates."
+      source_urls: ["https://www.taxaj.com/learn/?p=384"]
+      verification: needs_confirmation
+      verified_on: 2026-10-24
+      notes: "Single secondary source only - confirm against Rule 59 and notifications."
+extensions:
+  - id: EXT_3B_APR_2022
+    return_type: gstr3b
+    tax_period: 2022-04-01
+    filers: [monthly]
+    new_due_date: 2022-05-24
+    provenance:
+      citation: "Notification No. 05/2022-Central Tax dated 17.05.2022 (GSTR-3B for April 2022 extended to 24 May 2022)"
+      source_urls:
+        - "https://gstcouncil.gov.in/sites/default/files/2024-05/05_2022_ct_eng_2_1.pdf"
+      verification: verified_primary
+      verified_on: 2026-10-24
+      notes: "Only this extension has been verified for FY 2022-23; the list may be incomplete."

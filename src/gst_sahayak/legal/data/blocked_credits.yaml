@@ -1,0 +1,124 @@
+# Section 17(5) CGST Act - credit not available "notwithstanding" section 16.
+# Descriptions are paraphrased; exceptions list themes only.  The exact statutory
+# wording must be taken from the bare Act when drafting any notice.
+- id: B17_5_A
+  series: blocked.17_5_a
+  provision: "Section 17(5)(a)"
+  clause: "(a)"
+  title: "Motor vehicles for transport of persons (seating capacity up to 13 including driver)"
+  description: "Blocked unless used for further supply of such vehicles, transport of passengers, or driving training."
+  exceptions: ["further supply of motor vehicles", "transportation of passengers", "imparting training on driving such vehicles"]
+  effective_from: 2022-04-01
+  provenance: &sec17
+    citation: "Section 17(5) CGST Act, 2017 as amended; compiled bare text with amendment history"
+    source_urls:
+      - "https://www.cggst.com/uploads/document/1753685259-section-17.pdf"
+      - "https://fintaxblog.com/section-17-of-cgst-act-2017-apportionment-of-credit-and-blocked-credits/"
+    verification: verified_secondary
+    verified_on: 2026-10-24
+    notes: "Compare each clause with the official bare Act before drafting a notice."
+- id: B17_5_AA
+  series: blocked.17_5_aa
+  provision: "Section 17(5)(aa)"
+  clause: "(aa)"
+  title: "Vessels and aircraft"
+  description: "Blocked unless used for specified purposes (same-category supply, passenger transport, training, transport of goods)."
+  exceptions: ["supply of vessels/aircraft of the same category", "passenger transport", "training on navigating/flying", "transportation of goods"]
+  effective_from: 2022-04-01
+  provenance: *sec17
+- id: B17_5_AB
+  series: blocked.17_5_ab
+  provision: "Section 17(5)(ab)"
+  clause: "(ab)"
+  title: "General insurance, servicing, repair and maintenance of vehicles/vessels/aircraft in (a) and (aa)"
+  description: "Blocked, but allowed where the vehicle/vessel/aircraft itself is used for the permitted purposes, or the recipient manufactures them or supplies insurance for them."
+  exceptions: ["underlying vehicle used for a permitted purpose", "recipient is a manufacturer of such vehicles/vessels/aircraft", "recipient supplies general insurance for them"]
+  effective_from: 2022-04-01
+  provenance: *sec17
+- id: B17_5_B
+  series: blocked.17_5_b
+  provision: "Section 17(5)(b)"
+  clause: "(b)"
+  title: "Food and beverages, outdoor catering, beauty treatment, health services, cosmetic/plastic surgery, club or fitness membership, employee travel benefits, life and health insurance (as listed in the clause)"
+  description: "Blocked, with category-specific exceptions (e.g. used for an outward supply of the same category, or where law obliges the employer to provide the benefit)."
+  exceptions: ["inward supply used for an outward taxable supply of the same category or as part of a composite/mixed supply", "benefit that the employer is obliged by law to provide to employees"]
+  effective_from: 2022-04-01
+  provenance:
+    citation: "Section 17(5)(b) CGST Act, 2017 as amended"
+    source_urls: ["https://www.cggst.com/uploads/document/1753685259-section-17.pdf"]
+    verification: needs_confirmation
+    verified_on: 2026-10-24
+    notes: "Sub-item list and exception wording differ across versions of the clause - confirm exact text for FY 2022-23 before classifying line items."
+- id: B17_5_C
+  series: blocked.17_5_c
+  provision: "Section 17(5)(c)"
+  clause: "(c)"
+  title: "Works contract services for construction of immovable property (other than plant and machinery)"
+  description: "Blocked unless the service is an input for further supply of works contract service."
+  exceptions: ["input service for further supply of works contract service", "plant and machinery"]
+  effective_from: 2022-04-01
+  provenance: *sec17
+- id: B17_5_D
+  series: blocked.17_5_d
+  provision: "Section 17(5)(d)"
+  clause: "(d)"
+  title: "Goods/services received for construction of immovable property on own account (other than plant and machinery)"
+  description: "Blocked; 'plant and machinery' (not 'plant or machinery') is the exclusion. The wording change applies retrospectively from 01.07.2017."
+  exceptions: ["plant and machinery (as defined in the Explanation to section 17)"]
+  effective_from: 2022-04-01
+  provenance:
+    citation: "Finance Act, 2025 s.124 - 'plant or machinery' substituted by 'plant and machinery', deemed from 01.07.2017; brought into force by Notification 16/2025-CT"
+    source_urls:
+      - "https://fintaxblog.com/section-17-of-cgst-act-2017-apportionment-of-credit-and-blocked-credits/"
+      - "https://taxguru.in/?p=1080251"
+    verification: verified_secondary
+    verified_on: 2026-10-24
+- id: B17_5_E
+  series: blocked.17_5_e
+  provision: "Section 17(5)(e)"
+  clause: "(e)"
+  title: "Goods or services on which tax has been paid under the composition levy (section 10)"
+  description: "Blocked."
+  effective_from: 2022-04-01
+  provenance: &sec17_memory
+    citation: "Section 17(5) CGST Act, 2017"
+    source_urls: ["https://fermor.in/blogs/ineligible-itc-under-gst-section-17-5"]
+    verification: verified_secondary
+    verified_on: 2026-10-24
+- id: B17_5_F
+  series: blocked.17_5_f
+  provision: "Section 17(5)(f)"
+  clause: "(f)"
+  title: "Goods or services received by a non-resident taxable person (except on goods imported)"
+  description: "Blocked."
+  effective_from: 2022-04-01
+  provenance: *sec17_memory
+- id: B17_5_G
+  series: blocked.17_5_g
+  provision: "Section 17(5)(g)"
+  clause: "(g)"
+  title: "Goods or services used for personal consumption"
+  description: "Blocked."
+  effective_from: 2022-04-01
+  provenance: *sec17_memory
+- id: B17_5_H
+  series: blocked.17_5_h
+  provision: "Section 17(5)(h)"
+  clause: "(h)"
+  title: "Goods lost, stolen, destroyed, written off or disposed of by way of gift or free samples"
+  description: "Blocked."
+  effective_from: 2022-04-01
+  provenance: *sec17_memory
+- id: B17_5_I
+  series: blocked.17_5_i
+  provision: "Section 17(5)(i)"
+  clause: "(i)"
+  title: "Tax paid under sections 74, 129 and 130 (wording applicable to FY 2022-23)"
+  description: "Blocked. Later amended so that only section 74 for periods up to FY 2023-24 is listed."
+  effective_from: 2022-04-01
+  provenance:
+    citation: "Section 17(5)(i) CGST Act, 2017 - amended by Finance (No. 2) Act, 2024"
+    source_urls: ["https://fermor.in/blogs/ineligible-itc-under-gst-section-17-5", "https://www.mastersindia.co/blog/blocked-credit-gst-payments-know-your-gst-itc/"]
+    verification: verified_secondary
+    verified_on: 2026-10-24
+    notes: "Which wording governs FY 2022-23 (original vs amended) should be confirmed with the bare Act."

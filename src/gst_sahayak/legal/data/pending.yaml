@@ -1,0 +1,29 @@
+# Open legal questions. The application never treats these as settled.
+- id: P_17_5_FA_CSR
+  topic: "Section 17(5)(fa) - corporate social responsibility expenditure"
+  question: "From which date does clause (fa) apply? It is not encoded, so CSR-related ITC is not auto-blocked."
+  why_it_matters: "Could affect blocked-ITC results for FY 2022-23 and later."
+- id: P_16_2_BA
+  topic: "Section 16(2)(ba) - credit restricted in GSTR-2B"
+  question: "Confirm the commencement date of clause (ba); it is not encoded as an automated condition."
+  why_it_matters: "ITC shown as restricted in GSTR-2B may be ineligible from that date."
+- id: P_88B_UTILISATION
+  topic: "Rule 88B(3) - date of utilisation of wrongly availed ITC"
+  question: "Confirm the deemed-utilisation algorithm and the section 50(3) rate after the Finance Act 2022 amendments."
+  why_it_matters: "Determines the start date and amount of interest on wrongly availed ITC."
+- id: P_3B_EXTENSIONS
+  topic: "GSTR-3B due-date extensions during FY 2022-23"
+  question: "Only the April 2022 extension is verified. Check CBIC notifications for any other extension in the year."
+  why_it_matters: "A missed extension makes interest appear larger than it is."
+- id: P_INTEREST_CONVENTIONS
+  topic: "Interest day-count and rounding"
+  question: "Confirm how the GST portal counts days (365/366) and rounds interest."
+  why_it_matters: "Working-paper interest may differ from portal figures by small amounts."
+- id: P_DEMAND_SECTIONS
+  topic: "Sections 73/74 versus 74A and notice time limits"
+  question: "Confirm which demand section and time limits apply to the tax period and any extension notifications."
+  why_it_matters: "Decides which notice forms and deadlines apply when drafting DRC-01A / DRC-01."
+- id: P_ITC_TIME_LIMIT_EARLIER
+  topic: "Section 16(4) deadlines for invoices before FY 2022-23"
+  question: "Earlier years and the later sub-sections 16(5)/(6) are not encoded."
+  why_it_matters: "ITC time-bar checks are only reliable for FY 2022-23 onwards."

@@ -1,0 +1,2 @@
+[console_scripts]
+gst-sahayak = gst_sahayak.cli.app:app

@@ -1,0 +1,13 @@
+_row,period,Tax liability declared in GSTR-3B during the month [as per table 3.1(b)] | IGST,Tax liability declared in GSTR-3B during the month [as per table 3.1(b)] | CESS,"Tax liability declared in GSTR-1/IFF (Export and SEZ) during the month [as per table 6A, 6B, 9A, 9B, 9C] | IGST","Tax liability declared in GSTR-1/IFF (Export and SEZ) during the month [as per table 6A, 6B, 9A, 9B, 9C] | CESS",Shortfall (-)/ Excess (+) in liability (GSTR-3B - GSTR-1/IFF) | IGST,Shortfall (-)/ Excess (+) in liability (GSTR-3B - GSTR-1/IFF) | CESS,Cumulative Shortfall (-)/ Excess (+) in liability (GSTR-3B - GSTR-1/IFF) | IGST,Cumulative Shortfall (-)/ Excess (+) in liability (GSTR-3B - GSTR-1/IFF) | CESS,Cumulative Shortfall (-)/ Excess (+) in liability (GSTR-3B – GSTR-1/IFF) as percentage (%) | IGST,Cumulative Shortfall (-)/ Excess (+) in liability (GSTR-3B – GSTR-1/IFF) as percentage (%) | CESS
+7,2022-04-01,0,0,0,0,0,0,0,0,,
+8,2022-05-01,0,0,0,0,0,0,0,0,,
+9,2022-06-01,0,0,0,0,0,0,0,0,,
+10,2022-07-01,0,0,0,0,0,0,0,0,,
+11,2022-08-01,0,0,0,0,0,0,0,0,,
+12,2022-09-01,0,0,0,0,0,0,0,0,,
+13,2022-10-01,0,0,0,0,0,0,0,0,,
+14,2022-11-01,0,0,0,0,0,0,0,0,,
+15,2022-12-01,0,0,0,0,0,0,0,0,,
+16,2023-01-01,0,0,0,0,0,0,0,0,,
+17,2023-02-01,0,0,0,0,0,0,0,0,,
+18,2023-03-01,0,0,0,0,0,0,0,0,,

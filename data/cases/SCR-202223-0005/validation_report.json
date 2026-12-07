@@ -1,0 +1,514 @@
+{
+  "case_ref": "SCR-202223-0005",
+  "blocking": true,
+  "coverage": [
+    {
+      "document": "Comparison statement (tax liability & ITC)",
+      "state": "invalid",
+      "files": [
+        "comparison statement.xlsx"
+      ]
+    },
+    {
+      "document": "GSTR-1 / IFF (summary)",
+      "state": "ok",
+      "files": [
+        "GSTR-1.pdf"
+      ]
+    },
+    {
+      "document": "GSTR-3B",
+      "state": "ok",
+      "files": [
+        "GSTR3B.pdf"
+      ]
+    },
+    {
+      "document": "GSTR-2B",
+      "state": "warnings",
+      "files": [
+        "2B Reconcilation.xlsx",
+        "GSTR2B (2).xlsx"
+      ]
+    },
+    {
+      "document": "GSTR-2A",
+      "state": "missing",
+      "files": []
+    },
+    {
+      "document": "GSTR-9 (annual return)",
+      "state": "ok",
+      "files": [
+        "GSTR9.pdf"
+      ]
+    },
+    {
+      "document": "GSTR-9C (reconciliation statement)",
+      "state": "ok",
+      "files": [
+        "GSTR-9C.pdf"
+      ]
+    },
+    {
+      "document": "Sales / supply register",
+      "state": "warnings",
+      "files": [
+        "REGISTER FORMAT.xlsx",
+        "Sales Register.xlsx"
+      ]
+    },
+    {
+      "document": "Purchase / ITC register",
+      "state": "invalid",
+      "files": [
+        "REGISTER FORMAT.xlsx"
+      ]
+    },
+    {
+      "document": "RCM register",
+      "state": "warnings",
+      "files": [
+        "REGISTER FORMAT.xlsx"
+      ]
+    },
+    {
+      "document": "Credit note register",
+      "state": "warnings",
+      "files": [
+        "REGISTER FORMAT.xlsx"
+      ]
+    },
+    {
+      "document": "Export register",
+      "state": "warnings",
+      "files": [
+        "REGISTER FORMAT.xlsx"
+      ]
+    },
+    {
+      "document": "ITC reversal register",
+      "state": "warnings",
+      "files": [
+        "REGISTER FORMAT.xlsx"
+      ]
+    }
+  ],
+  "checklist_issues": [
+    {
+      "severity": "info",
+      "code": "MULTIPLE_FILES",
+      "message": "GSTR-2B: 2 files found; overlapping entries will be de-duplicated during reconciliation.",
+      "location": null
+    },
+    {
+      "severity": "info",
+      "code": "DOCUMENT_MISSING",
+      "message": "GSTR-2A: not found in the folder (optional).",
+      "location": null
+    },
+    {
+      "severity": "warning",
+      "code": "DUPLICATE_DOCUMENT",
+      "message": "Sales / supply register: 2 files matched (REGISTER FORMAT.xlsx, Sales Register.xlsx). Keep only the correct one.",
+      "location": null
+    }
+  ],
+  "documents": [
+    {
+      "file": "2B Reconcilation.xlsx",
+      "doc_type": "gstr2b",
+      "status": "valid_with_warnings",
+      "confidence": 1.0,
+      "rows": 12557,
+      "sheets": [
+        "B2B",
+        "CDNR ",
+        "B2B A",
+        "CDNR A",
+        "IMPG"
+      ],
+      "facts": {},
+      "extracted": {
+        "b2b": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\gstr2b__2b-reconcilation__b2b.csv",
+        "cdnr": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\gstr2b__2b-reconcilation__cdnr.csv"
+      },
+      "issues": [
+        {
+          "severity": "info",
+          "code": "DATE_OUTSIDE_FY",
+          "message": "2B Reconcilation.xlsx / B2B: 100 entries are dated outside FY 2022-23 (earliest 2021-11-09, latest 2022-03-31).",
+          "location": "rows 28, 29, 35, 78, 79 ..."
+        },
+        {
+          "severity": "warning",
+          "code": "REPEATED_DOCUMENT_KEYS",
+          "message": "2B Reconcilation.xlsx / B2B: 492 rows share the same supplier_gstin + doc_number + doc_date with another row. Reviewed in the duplicate-invoice checks.",
+          "location": null
+        },
+        {
+          "severity": "info",
+          "code": "DATE_OUTSIDE_FY",
+          "message": "2B Reconcilation.xlsx / CDNR : 5 entries are dated outside FY 2022-23 (earliest 2021-12-06, latest 2022-03-31).",
+          "location": "rows 8, 9, 35, 93, 94"
+        },
+        {
+          "severity": "warning",
+          "code": "REPEATED_DOCUMENT_KEYS",
+          "message": "2B Reconcilation.xlsx / CDNR : 10 rows share the same supplier_gstin + doc_number + doc_date with another row. Reviewed in the duplicate-invoice checks.",
+          "location": null
+        },
+        {
+          "severity": "info",
+          "code": "SHEET_NOT_USED_YET",
+          "message": "Sheet 'B2B A' recognised; it is not used in this release.",
+          "location": null
+        },
+        {
+          "severity": "info",
+          "code": "SHEET_NOT_USED_YET",
+          "message": "Sheet 'CDNR A' recognised; it is not used in this release.",
+          "location": null
+        },
+        {
+          "severity": "info",
+          "code": "SHEET_NOT_USED_YET",
+          "message": "Sheet 'IMPG' recognised; it is not used in this release.",
+          "location": null
+        }
+      ]
+    },
+    {
+      "file": "comparison statement.xlsx",
+      "doc_type": "comparison_statement",
+      "status": "invalid",
+      "confidence": 1.0,
+      "rows": 96,
+      "sheets": [
+        "Tax Liability Summary",
+        "Comparison Summary",
+        "Tax liability",
+        "Reverse charge",
+        "Export and SEZ",
+        "ITC (Other than IMPG)",
+        "ITC (IMPG)",
+        "RCM_LIABILITY_ITC"
+      ],
+      "facts": {
+        "gstin": "27AABCM1524B1Z4",
+        "legal_name": "MAHARASHTRA FASTNERS PVT LTD",
+        "generated_at": "20/04/2023 11:55 AM",
+        "financial_year": "2022-23"
+      },
+      "extracted": {
+        "tax_liability_summary": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\comparison_statement__comparison-statement__tax_liability_summary.csv",
+        "comparison_summary": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\comparison_statement__comparison-statement__comparison_summary.csv",
+        "tax_liability": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\comparison_statement__comparison-statement__tax_liability.csv",
+        "reverse_charge": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\comparison_statement__comparison-statement__reverse_charge.csv",
+        "export_sez": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\comparison_statement__comparison-statement__export_sez.csv",
+        "itc_other_than_impg": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\comparison_statement__comparison-statement__itc_other_than_impg.csv",
+        "itc_impg": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\comparison_statement__comparison-statement__itc_impg.csv",
+        "rcm_liability_itc": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\comparison_statement__comparison-statement__rcm_liability_itc.csv"
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "code": "TAXPAYER_GSTIN_MISMATCH",
+          "message": "comparison statement.xlsx is for GSTIN 27AABCM1524B1Z4, but the case GSTIN is 27AABCI2357N1ZA.",
+          "location": null
+        },
+        {
+          "severity": "warning",
+          "code": "TAXPAYER_NAME_MISMATCH",
+          "message": "Legal name in comparison statement.xlsx ('MAHARASHTRA FASTNERS PVT LTD') differs from the case ('VENTIVE HOSPITALITY LIMITED').",
+          "location": null
+        }
+      ]
+    },
+    {
+      "file": "GSTR-1.pdf",
+      "doc_type": "gstr1",
+      "status": "valid",
+      "confidence": 1.0,
+      "rows": null,
+      "sheets": [],
+      "facts": {
+        "pages": 4,
+        "financial_year": "2022-23",
+        "gstin": "27AABCI2357N1ZA",
+        "legal_name": "VENTIVE HOSPITALITY LIMITED",
+        "arn": null
+      },
+      "extracted": {},
+      "issues": []
+    },
+    {
+      "file": "GSTR-9C.pdf",
+      "doc_type": "gstr9c",
+      "status": "valid",
+      "confidence": 1.0,
+      "rows": null,
+      "sheets": [],
+      "facts": {
+        "pages": 9,
+        "financial_year": "2022-23",
+        "gstin": "27AABCI2357N1ZA",
+        "legal_name": "VENTIVE HOSPITALITY LIMITED",
+        "arn": "AD2703236165173"
+      },
+      "extracted": {},
+      "issues": []
+    },
+    {
+      "file": "GSTR2B (2).xlsx",
+      "doc_type": "gstr2b",
+      "status": "valid_with_warnings",
+      "confidence": 1.0,
+      "rows": 1123,
+      "sheets": [
+        "B2B",
+        "B2B-CDNR",
+        "B2BA",
+        "B2B-CDNRA",
+        "IMPG"
+      ],
+      "facts": {},
+      "extracted": {
+        "b2b": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\gstr2b__gstr2b-2__b2b.csv",
+        "cdnr": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\gstr2b__gstr2b-2__cdnr.csv"
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "REPEATED_DOCUMENT_KEYS",
+          "message": "GSTR2B (2).xlsx / B2B: 45 rows share the same supplier_gstin + doc_number + doc_date with another row. Reviewed in the duplicate-invoice checks.",
+          "location": null
+        },
+        {
+          "severity": "warning",
+          "code": "REPEATED_DOCUMENT_KEYS",
+          "message": "GSTR2B (2).xlsx / B2B-CDNR: 2 rows share the same supplier_gstin + doc_number + doc_date with another row. Reviewed in the duplicate-invoice checks.",
+          "location": null
+        },
+        {
+          "severity": "info",
+          "code": "SHEET_NOT_USED_YET",
+          "message": "Sheet 'B2BA' recognised; it is not used in this release.",
+          "location": null
+        },
+        {
+          "severity": "info",
+          "code": "SHEET_NOT_USED_YET",
+          "message": "Sheet 'B2B-CDNRA' recognised; it is not used in this release.",
+          "location": null
+        },
+        {
+          "severity": "info",
+          "code": "SHEET_NOT_USED_YET",
+          "message": "Sheet 'IMPG' recognised; it is not used in this release.",
+          "location": null
+        }
+      ]
+    },
+    {
+      "file": "GSTR3B.pdf",
+      "doc_type": "gstr3b",
+      "status": "valid",
+      "confidence": 1.0,
+      "rows": null,
+      "sheets": [],
+      "facts": {
+        "pages": 4,
+        "financial_year": "2022-23",
+        "gstin": "27AABCI2357N1ZA",
+        "legal_name": "VENTIVE HOSPITALITY LIMITED",
+        "arn": null
+      },
+      "extracted": {},
+      "issues": []
+    },
+    {
+      "file": "GSTR9.pdf",
+      "doc_type": "gstr9",
+      "status": "valid",
+      "confidence": 1.0,
+      "rows": null,
+      "sheets": [],
+      "facts": {
+        "pages": 8,
+        "financial_year": "2022-23",
+        "gstin": "27AABCI2357N1ZA",
+        "legal_name": "VENTIVE HOSPITALITY LIMITED",
+        "arn": null
+      },
+      "extracted": {},
+      "issues": []
+    },
+    {
+      "file": "REGISTER FORMAT.xlsx",
+      "doc_type": "sales_register",
+      "status": "valid_with_warnings",
+      "confidence": 1.0,
+      "rows": 24,
+      "sheets": [
+        "SUPPLY DETAILS"
+      ],
+      "facts": {},
+      "extracted": {
+        "sales": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\sales_register__register-format__sales.csv"
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "DATE_OUTSIDE_FY",
+          "message": "REGISTER FORMAT.xlsx / SUPPLY DETAILS: 1 entries are dated outside FY 2022-23 (earliest 2023-05-17, latest 2023-05-17).",
+          "location": "rows 3"
+        }
+      ]
+    },
+    {
+      "file": "REGISTER FORMAT.xlsx",
+      "doc_type": "export_register",
+      "status": "valid_with_warnings",
+      "confidence": 1.0,
+      "rows": 24,
+      "sheets": [
+        "EXPORT"
+      ],
+      "facts": {},
+      "extracted": {
+        "export": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\export_register__register-format__export.csv"
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "DATE_OUTSIDE_FY",
+          "message": "REGISTER FORMAT.xlsx / EXPORT: 1 entries are dated outside FY 2022-23 (earliest 2023-05-17, latest 2023-05-17).",
+          "location": "rows 3"
+        }
+      ]
+    },
+    {
+      "file": "REGISTER FORMAT.xlsx",
+      "doc_type": "itc_register",
+      "status": "invalid",
+      "confidence": 1.0,
+      "rows": 0,
+      "sheets": [
+        "ITC REGISTER"
+      ],
+      "facts": {},
+      "extracted": {
+        "itc": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\itc_register__register-format__itc.csv"
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "code": "NO_DATA_ROWS",
+          "message": "REGISTER FORMAT.xlsx / ITC REGISTER has no data rows.",
+          "location": null
+        }
+      ]
+    },
+    {
+      "file": "REGISTER FORMAT.xlsx",
+      "doc_type": "rcm_register",
+      "status": "valid_with_warnings",
+      "confidence": 1.0,
+      "rows": 0,
+      "sheets": [
+        "RCM"
+      ],
+      "facts": {},
+      "extracted": {
+        "rcm": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\rcm_register__register-format__rcm.csv"
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "EMPTY_REGISTER",
+          "message": "REGISTER FORMAT.xlsx / RCM has no data rows. Treated as a nil register - confirm with the taxpayer that there were no such transactions.",
+          "location": null
+        }
+      ]
+    },
+    {
+      "file": "REGISTER FORMAT.xlsx",
+      "doc_type": "credit_note_register",
+      "status": "valid_with_warnings",
+      "confidence": 1.0,
+      "rows": 24,
+      "sheets": [
+        "CREDIT NOTE"
+      ],
+      "facts": {},
+      "extracted": {
+        "credit_note": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\credit_note_register__register-format__credit_note.csv"
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "DATE_OUTSIDE_FY",
+          "message": "REGISTER FORMAT.xlsx / CREDIT NOTE: 1 entries are dated outside FY 2022-23 (earliest 2023-05-17, latest 2023-05-17).",
+          "location": "rows 4"
+        }
+      ]
+    },
+    {
+      "file": "REGISTER FORMAT.xlsx",
+      "doc_type": "itc_reversal_register",
+      "status": "valid_with_warnings",
+      "confidence": 1.0,
+      "rows": 0,
+      "sheets": [
+        "ITC REVERSAL"
+      ],
+      "facts": {},
+      "extracted": {
+        "itc_reversal": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\itc_reversal_register__register-format__itc_reversal.csv"
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "EMPTY_REGISTER",
+          "message": "REGISTER FORMAT.xlsx / ITC REVERSAL has no data rows. Treated as a nil register - confirm with the taxpayer that there were no such transactions.",
+          "location": null
+        }
+      ]
+    },
+    {
+      "file": "Sales Register.xlsx",
+      "doc_type": "sales_register",
+      "status": "valid_with_warnings",
+      "confidence": 1.0,
+      "rows": 32605,
+      "sheets": [
+        "Sales Conso"
+      ],
+      "facts": {},
+      "extracted": {
+        "sales": "F:\\GSTSahayak\\GSTSahayak_stage1\\data\\cases\\SCR-202223-0005\\extracted\\sales_register__sales-register__sales.csv"
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "GSTIN_INVALID_FORMAT",
+          "message": "Sales Register.xlsx / Sales Conso: 413 of 31579 GSTINs in 'customer_gstin' are not in valid GSTIN format.",
+          "location": "rows 3358, 3359, 3360, 3361, 3362 ..."
+        },
+        {
+          "severity": "warning",
+          "code": "REPEATED_DOCUMENT_KEYS",
+          "message": "Sales Register.xlsx / Sales Conso: 12957 rows share the same customer_gstin + doc_number + doc_date with another row. Reviewed in the duplicate-invoice checks.",
+          "location": null
+        },
+        {
+          "severity": "info",
+          "code": "SHEETS_IGNORED",
+          "message": "Ignored sheet(s) in Sales Register.xlsx: Sheet1.",
+          "location": null
+        }
+      ]
+    }
+  ]
+}
